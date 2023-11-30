@@ -1,6 +1,6 @@
 Das Wiki gliedert sich in folgende Abschnitte:
 
-[**Einleitung**](https://github.com/FriedeHell/Panda/wiki/Einleitung)  
+### [**Einleitung**](https://github.com/FriedeHell/Panda/wiki/Einleitung)  
 In diesem Abschnitt wird eine kurze Einführung in das Robotersystem sowie die Ziele und Anwendungsbereiche des Projekts gegeben.
 
 [**Installation**](https://github.com/FriedeHell/Panda/wiki/Installation)
