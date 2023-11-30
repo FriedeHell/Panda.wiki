@@ -11,12 +11,12 @@ Die Funktion
 `franka_communication_test(<robot ip string>);`
 gibt die Ergebnisse des Kommunikationstests zurück.
  
-Die Funktion
-`franka_joint_point_to_point_motion(<robot ip string>, … <7 element double array with target … configuration>, … <0 to 1 scalar speed factor>);`
-ermöglicht eine Punkt-zu-Punkt-Bewegung des Franka Emika-Roboters, indem sie seine Gelenkpositionen an eine vordefinierte Zielkonfiguration anpasst. Dies erfolgt durch Verwendung der IP-Adresse des Roboters, eines 7-elementigen Arrays mit den Zielpositionen der Gelenke und eines skalaren Faktors zur Geschwindigkeitskontrolle mit werten zwischen 0 und 1. 
-Die Funktion
->> franka_joint_poses(<robot ip string>); 
-gibt ein cell array mit den aktuellen Gelenkpositionen des Roboters zurück. 
-Die Funktion 
->> franka_robot_state(<robot ip string>);
-gibt den aktuellen Status des Roboters zurück (Franka Emika, 2023a).
+Die Funktion  
+`franka_joint_point_to_point_motion(<robot ip string>, … <7 element double array with target … configuration>, … <0 to 1 scalar speed factor>);`  
+ermöglicht eine Punkt-zu-Punkt-Bewegung des Franka Emika-Roboters, indem sie seine Gelenkpositionen an eine vordefinierte Zielkonfiguration anpasst. Dies erfolgt durch Verwendung der IP-Adresse des Roboters, eines 7-elementigen Arrays mit den Zielpositionen der Gelenke und eines skalaren Faktors zur Geschwindigkeitskontrolle mit werten zwischen 0 und 1.  
+Die Funktion  
+`>> franka_joint_poses(<robot ip string>); `  
+gibt ein cell array mit den aktuellen Gelenkpositionen des Roboters zurück.  
+Die Funktion   
+`>> franka_robot_state(<robot ip string>);`   
+gibt den aktuellen Status des Roboters zurück.  
