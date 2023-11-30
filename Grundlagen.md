@@ -10,7 +10,7 @@ Geräteübersicht: Die folgende Abbildung zeigt ein Verkabelungsbeispiel, um ein
 
 Pilot des Franka Emika Panda. Über den Piloten können die Benutzerschnittstelle Desk und integrierte Endeffektoren wie Hand direkt vom Roboterarm aus bedient werden.
 
-![Seitenansicht: Erreichbarer Raum des Endeffektorflanschs](Grundlagen%20883e7827cbcc4edca55e4b5e11cd8f17/Untitled%202.png)
+![Seitenansicht: Erreichbarer Raum des Endeffektorflanschs](https://devicebase.net/assets/img/content/ef04fd26903ae18bf60de44b5957baa4.png)
 
 Seitenansicht: Erreichbarer Raum des Endeffektorflanschs
 
