@@ -2,7 +2,7 @@
 
 ## Hardwarekomponenten im Detail
 
-![Geräteübersicht: Die folgende Abbildung zeigt ein Verkabelungsbeispiel, um einen Überblick über die Ausrüstüng zu geben](Grundlagen%20883e7827cbcc4edca55e4b5e11cd8f17/Untitled.png)
+![Geräteübersicht: Die folgende Abbildung zeigt ein Verkabelungsbeispiel, um einen Überblick über die Ausrüstüng zu geben](https://github.com/FriedeHell/Panda/blob/main/Grafiken/Panda_Geraeteuebersicht.png)
 
 Geräteübersicht: Die folgende Abbildung zeigt ein Verkabelungsbeispiel, um einen Überblick über die Ausrüstüng zu geben
 
