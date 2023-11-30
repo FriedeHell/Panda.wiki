@@ -14,7 +14,7 @@ Pilot des Franka Emika Panda. Über den Piloten können die Benutzerschnittstell
 
 Seitenansicht: Erreichbarer Raum des Endeffektorflanschs
 
-![Draufsicht: Erreichbarer Raum des Endeffektorflanschs](Grundlagen%20883e7827cbcc4edca55e4b5e11cd8f17/Untitled%203.png)
+![Draufsicht: Erreichbarer Raum des Endeffektorflanschs](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRHc2O4jqeAtnE0Pq0FX_dOmfmErLoviY5Tu0uDmm8S_ETZZp1s1UePSBpdsiLN6Z54yPU&usqp=CAU)
 
 Draufsicht: Erreichbarer Raum des Endeffektorflanschs
 
