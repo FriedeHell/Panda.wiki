@@ -3,10 +3,10 @@ Das Wiki gliedert sich in folgende Abschnitte:
 [**Einleitung**](https://github.com/FriedeHell/Panda/wiki/Einleitung)  
 In diesem Abschnitt wird eine kurze Einführung in das Robotersystem sowie die Ziele und Anwendungsbereiche des Projekts gegeben.
 
-[**Installation**](https://github.com/FriedeHell/Panda/wiki/Installation)  
+[**Installation**](https://github.com/FriedeHell/Panda/wiki/Installation)
 Hier wird die Hardware- und Software-Installation beschrieben, die zur Einrichtung des Projekts erforderlich ist.
 
-[**Grundlagen**](https://github.com/FriedeHell/Panda/wiki/Grundlagen)  
+[**Grundlagen**](https://github.com/FriedeHell/Panda/wiki/Grundlagen) 
 Dieser Abschnitt erläutert die Systemarchitektur sowie die Hard- und Softwarekomponenten in Detail und beschreibt das Starten und Herunterfahren des Systems.
 
 [**Bedienung**](https://github.com/FriedeHell/Panda/wiki/Bedienung)  
