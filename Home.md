@@ -18,11 +18,11 @@ Im Fokus dieses Abschnitts stehen die verwendeten Programmiersprachen und Framew
 [**Kommunikation**](https://github.com/FriedeHell/Panda/wiki/Kommunikation)  
 Hier wird auf die unterstützten Kommunikationsprotokolle "libfranka" und "Franka Matlab" eingegangen.
 
-
+[**Troubleshooting und Debugging**](https://github.com/FriedeHell/Panda/wiki/Troubleshooting-und-Debugging)
 In diesem Abschnitt finden Sie Unterstützungsmöglichkeiten und nützliche Ressourcen zur Fehlerbehebung bei Software- und Hardwareproblemen.
 
-**Community und Ressourcen**  
+[**Community und Ressourcen**](https://github.com/FriedeHell/Panda/wiki/Community-und-Ressourcen)    
 Enthält eine Zusammenstellung hilfreicher Links und Ressourcen.
 
-**Aktualisierungen und Roadmap**  
+[**Aktualisierungen und Roadmap**](https://github.com/FriedeHell/Panda/wiki/Aktualisierungen-und-Roadmap)   
 Hier werden zukünftige Software-Updates dokumentiert, sowie Einblick in zukünftige Entwicklungen
