@@ -3,16 +3,16 @@ Das Wiki gliedert sich in folgende Abschnitte:
 **Einleitung**
 In diesem Abschnitt wird eine kurze Einführung in das Robotersystem sowie die Ziele und Anwendungsbereiche des Projekts gegeben.
 
-**Installation **
+**Installation**
 Hier wird die Hardware- und Software-Installation beschrieben, die zur Einrichtung des Projekts erforderlich ist.
 
-**Grundlagen **
+**Grundlagen**
 Dieser Abschnitt erläutert die Systemarchitektur sowie die Hard- und Softwarekomponenten in Detail und beschreibt das Starten und Herunterfahren des Systems.
 
-**Bedienung **
+**Bedienung**
 Dieser Abschnitt umfasst eine Erläuterung grundlegender Befehle und Steuerungsoptionen der App sowie eine Beschreibung der Benutzeroberfläche.
 
-**Programmierung **
+**Programmierung**
 Im Fokus dieses Abschnitts stehen die verwendeten Programmiersprachen und Frameworks sowie ein Beispielcode für einfache Bewegungen.
 
 Kommunikation 
