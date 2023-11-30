@@ -18,7 +18,7 @@ Im Fokus dieses Abschnitts stehen die verwendeten Programmiersprachen und Framew
 [**Kommunikation**](https://github.com/FriedeHell/Panda/wiki/Kommunikation)  
 Hier wird auf die unterstützten Kommunikationsprotokolle "libfranka" und "Franka Matlab" eingegangen.
 
-**Troubleshooting und Debugging**
+
 In diesem Abschnitt finden Sie Unterstützungsmöglichkeiten und nützliche Ressourcen zur Fehlerbehebung bei Software- und Hardwareproblemen.
 
 **Community und Ressourcen**  
