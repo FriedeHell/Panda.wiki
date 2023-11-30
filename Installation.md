@@ -22,7 +22,6 @@ Systemanforderungen für die Nutzung des Franka Control Interface (FCI) sind hie
 > [!NOTE]
 > Eine schnelle Ethernet-Verbindung zwischen PC und Roboter ist unerlässlich für die Kommunikation zwischen beiden Geräten. Der Computer benötigt einen direkten LAN-Anschluss ohne Adapter oder andere Zusatzgeräte.
 
-</aside>
 
 ## Ubuntu
 
@@ -34,10 +33,9 @@ Die FCI Dokumentation gibt an, dass die Ubuntu-Versionen 20.04 (Focal Fossa), 18
 
 Der funktionierende Ansatz verwendet die aktuelle Version von Ubuntu:
 
-<aside>
-💡 **Ubuntu 22.04. Pro**
+> [!Note]
+> **Ubuntu 22.04. Pro**
 
-</aside>
 
 Hier kann der Realtime-Kernel einfach und schnell aktiviert werden.
 
@@ -50,19 +48,15 @@ Hier kann der Realtime-Kernel einfach und schnell aktiviert werden.
 
 Die Installation des Franka Control Interface (FCI) wird in einem hilfreichen Video für Ubuntu erklärt: [Die **Anleitung** finden Sie hier.](https://www.youtube.com/watch?v=91wFDNHVXI4) 
 
-<aside>
-💡 Voraussetzung dafür ist, dass der Realtime-Kernel bereits aktiviert wurde.
-
-</aside>
+> [!Note]
+> Voraussetzung dafür ist, dass der Realtime-Kernel bereits aktiviert wurde.
 
 Weitere Informationen zur Installation finden Sie in der [FCI-Dokumentation](https://frankaemika.github.io/docs/installation_linux.html#).
 
 ## MATLAB
 
-<aside>
-💡 Die in diesem Projekt genutzte Version von Matlab ist R2023a.
-
-</aside>
+> [!Note]
+> Die in diesem Projekt genutzte Version von Matlab ist R2023a.
 
 Eine Anleitung zur Installation von Matlab unter Ubuntu [finden Sie hier.](https://linux.how2shout.com/how-to-install-matlab-in-ubuntu-22-04/.)
 
