@@ -1,0 +1,28 @@
+Das Wiki gliedert sich in folgende Abschnitte:
+
+**Einleitung**
+In diesem Abschnitt wird eine kurze Einführung in das Robotersystem sowie die Ziele und Anwendungsbereiche des Projekts gegeben.
+
+**Installation **
+Hier wird die Hardware- und Software-Installation beschrieben, die zur Einrichtung des Projekts erforderlich ist.
+
+**Grundlagen **
+Dieser Abschnitt erläutert die Systemarchitektur sowie die Hard- und Softwarekomponenten in Detail und beschreibt das Starten und Herunterfahren des Systems.
+
+**Bedienung **
+Dieser Abschnitt umfasst eine Erläuterung grundlegender Befehle und Steuerungsoptionen der App sowie eine Beschreibung der Benutzeroberfläche.
+
+**Programmierung **
+Im Fokus dieses Abschnitts stehen die verwendeten Programmiersprachen und Frameworks sowie ein Beispielcode für einfache Bewegungen.
+
+Kommunikation 
+Hier wird auf die unterstützten Kommunikationsprotokolle "libfranka" und "Franka Matlab" eingegangen.
+
+Troubleshooting und Debugging 
+In diesem Abschnitt finden Sie Unterstützungsmöglichkeiten und nützliche Ressourcen zur Fehlerbehebung bei Software- und Hardwareproblemen.
+
+Community und Ressourcen
+Enthält eine Zusammenstellung hilfreicher Links und Ressourcen.
+
+Aktualisierungen und Roadmap 
+Hier werden zukünftige Software-Updates dokumentiert, sowie Einblick in zukünftige Entwicklungen
