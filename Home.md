@@ -15,14 +15,14 @@ Dieser Abschnitt umfasst eine Erläuterung grundlegender Befehle und Steuerungso
 **Programmierung**
 Im Fokus dieses Abschnitts stehen die verwendeten Programmiersprachen und Frameworks sowie ein Beispielcode für einfache Bewegungen.
 
-Kommunikation 
+**Kommunikation**
 Hier wird auf die unterstützten Kommunikationsprotokolle "libfranka" und "Franka Matlab" eingegangen.
 
-Troubleshooting und Debugging 
+**Troubleshooting und Debugging**
 In diesem Abschnitt finden Sie Unterstützungsmöglichkeiten und nützliche Ressourcen zur Fehlerbehebung bei Software- und Hardwareproblemen.
 
-Community und Ressourcen
+**Community und Ressourcen**
 Enthält eine Zusammenstellung hilfreicher Links und Ressourcen.
 
-Aktualisierungen und Roadmap 
+**Aktualisierungen und Roadmap**
 Hier werden zukünftige Software-Updates dokumentiert, sowie Einblick in zukünftige Entwicklungen
